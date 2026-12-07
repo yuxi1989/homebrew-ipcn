@@ -9,8 +9,6 @@ class Ipcn < Formula
 
   def install
     bin.install "ipcn"
-    bash_completion.install "completions/ipcn.bash" => "ipcn"
-    zsh_completion.install "completions/_ipcn"
   end
 
   test do
