@@ -1,8 +1,8 @@
 class Ipcn < Formula
   desc "IP/Domain geolocation & ASN lookup CLI"
   homepage "https://github.com/yuxi1989/ipcn"
-  url "https://github.com/yuxi1989/ipcn/archive/refs/tags/v0.2.12.tar.gz"
-  sha256 "c3a184264c7da4e67f71c849f57b552a43c30b78c3c8a432965f8557622ce3e0"
+  url "https://github.com/yuxi1989/ipcn/archive/refs/tags/v0.2.13.tar.gz"
+  sha256 "de7fc7ba98a5193c63ecae9e12d8b0784258abce1d73e3ab646ea082ea63bf37"
   license "MIT"
 
   depends_on "jq"
